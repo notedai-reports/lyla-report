@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NotedAI – Lyla Report</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #fcfcfc;
+      color: #222;
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    .page {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #fcfcfc;
+      padding: 48px 56px;
+    }
+
+    /* ── Logo ───────────────────────────────────────── */
+    .logo-wrap {
+      text-align: center;
+      padding: 32px 0 28px;
+    }
+    .logo-wrap img {
+      max-width: 220px;
+      width: 100%;
+    }
+    .logo-divider {
+      border: none;
+      border-top: 1px solid #e0e0e0;
+      margin-bottom: 32px;
+    }
+
+    /* ── Stats box ───────────────────────────────────── */
+    .stats-box {
+      border-left: 4px solid #2c3e9e;
+      padding: 18px 24px;
+      background: #fafafa;
+      border-radius: 0 4px 4px 0;
+      margin-bottom: 40px;
+    }
+    .stats-box p { margin-bottom: 4px; font-size: 15px; }
+    .stats-box p strong { font-weight: 700; }
+    .stats-box .breakdown-title {
+      margin-top: 12px;
+      font-weight: 700;
+      font-size: 14px;
+      color: #333;
+    }
+    .stats-box .breakdown-note {
+      font-size: 12px;
+      font-style: italic;
+      color: #777;
+      margin-bottom: 6px;
+    }
+    .stats-box ul {
+      list-style: disc;
+      padding-left: 20px;
+      font-size: 15px;
+    }
+    .stats-box ul li { margin-bottom: 2px; }
+
+    /* ── Section header bands ────────────────────────── */
+    .section-header {
+      border-radius: 4px;
+      padding: 12px 20px;
+      margin: 36px 0 24px;
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: .3px;
+    }
+    .section-header.issues     { background: #d63c2a; }
+    .section-header.compliments { background: #4a9c3f; }
+
+    /* ── Frequency group headings ────────────────────── */
+    .freq-heading {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .8px;
+      text-transform: uppercase;
+      color: #222;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 6px;
+      margin: 28px 0 16px;
+    }
+
+
+    /* ── Item list ───────────────────────────────────── */
+    .item-list { list-style: none; padding: 0; }
+    .item-list li {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 18px;
+      align-items: flex-start;
+    }
+    .item-list li::before {
+      content: "■";
+      color: #555;
+      font-size: 10px;
+      margin-top: 4px;
+      flex-shrink: 0;
+    }
+    .item-content { flex: 1; }
+    .item-name {
+      font-weight: 700;
+      font-size: 15px;
+      color: #111;
+      display: block;
+      margin-bottom: 3px;
+    }
+    .item-desc {
+      font-size: 14px;
+      color: #444;
+      line-height: 1.6;
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { box-shadow: none; margin: 0; padding: 32px 40px; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- LOGO -->
+  <div class="logo-wrap">
+    <img src="image.png" alt="NotedAI" />
+  </div>
+  <hr class="logo-divider" />
+
+  <!-- STATS -->
+  <div class="stats-box">
+    <p><strong>Duration:</strong> 20 Apr – 20 May 2026</p>
+    <p><strong>Total Feedback Collected:</strong> 576</p>
+    <p><strong>Negative Feedback:</strong> 94 (16.3%)</p>
+    <p class="breakdown-title">Breakdown of Negative Feedback:</p>
+    <p class="breakdown-note">*One feedback can have multiple category of complaints</p>
+    <ul>
+      <li>Food Issues: 58</li>
+      <li>Ambience Issues: 11</li>
+      <li>Drinks Issues: 15</li>
+      <li>Service Issues: 16</li>
+    </ul>
+  </div>
+
+  <!-- ══ FOOD ISSUES ════════════════════════════════════ -->
+  <div class="section-header issues">Food Issues</div>
+
+  <div class="freq-heading">Moderate Frequency Complaints</div>
+  <ul class="item-list">
+    <li><div class="item-content">
+      <span class="item-name">Sesame Prawn Toast</span>
+      <span class="item-desc">Described as too oily. (2)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Teriyaki Chicken</span>
+      <span class="item-desc">Described as rubbery and not very fresh. Also had an undesirable crunchy texture. (2)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Nachos &amp; Home-Made Jalapeño Dip</span>
+      <span class="item-desc">Arrived soggy. Lacked taste without the chicken. (2)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Wontons with Chilli Oil</span>
+      <span class="item-desc">Guests did not enjoy them. Served slightly late and cold. (2)</span>
+    </div></li>
+  </ul>
+
+  <div class="freq-heading">Low / Rare Frequency Complaints</div>
+  <ul class="item-list">
+    <li><div class="item-content">
+      <span class="item-name">Lyla Fried Chicken</span>
+      <span class="item-desc">Guest reported an issue with the coating. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Massaman Curry</span>
+      <span class="item-desc">Described as tasteless. Chicken felt to not pair well with it. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Stuffed Turkish Dumplings</span>
+      <span class="item-desc">Portion size was very small. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Linguini Chicken Carbonara with Truffle</span>
+      <span class="item-desc">Had a strong flavor and lacked sauce. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Lamb Adana</span>
+      <span class="item-desc">Described as slightly bland. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Bangkok Street Fried Rice</span>
+      <span class="item-desc">Too sweet for the guest's preference. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Bean and Cheese Taco</span>
+      <span class="item-desc">Portion quantity was insufficient. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Coorgi Mushroom Taco</span>
+      <span class="item-desc">Too tangy, acidic, and difficult to eat. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Yaca Vegan Burger</span>
+      <span class="item-desc">Taste was inconsistent compared to a previous visit. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Loaded Nachos</span>
+      <span class="item-desc">Arrived soggy. Tortilla chips were not as crispy as on previous visits. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Baked Cheese and Spinach Rolls</span>
+      <span class="item-desc">Guest disliked the sauce. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Burrito</span>
+      <span class="item-desc">No longer available on the menu. Guest expressed disappointment. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">XXL Monstruo Churros</span>
+      <span class="item-desc">Undercooked on the inside. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Corn Peach Chicken</span>
+      <span class="item-desc">Served cold. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Beer Battered Fish Taco</span>
+      <span class="item-desc">Described as slightly salty. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Spinach and Ricotta Gnocchi</span>
+      <span class="item-desc">Spinach had a bitter taste. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Singaporean Laksa Bowl</span>
+      <span class="item-desc">Noodles overcooked and tasteless. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Lyla Tres Leches</span>
+      <span class="item-desc">Guest said the recipe was not authentic — used rose water, biscuit, and rose syrup instead of traditional milk ingredients. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">The Best Truffle Mushroom Risotto</span>
+      <span class="item-desc">Described as too gooey. Guest felt it was not authentic. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Mushroom and Truffle Enchiladas</span>
+      <span class="item-desc">Not up to expectations. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Lyla Stuffed Ravioli</span>
+      <span class="item-desc">Described as very bland. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Mushroom Champur / Chicken Mushroom</span>
+      <span class="item-desc">Mislabeled as vegetarian. A non-meat-eater was served non-vegetarian food as a result. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">BBQ Corn Ribs</span>
+      <span class="item-desc">Difficult to eat and hard to cut. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Chicken Enchiladas</span>
+      <span class="item-desc">Minor unspecified issue reported. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Fungi Cappuccino</span>
+      <span class="item-desc">Guest did not enjoy the soup. (1)</span>
+    </div></li>
+  </ul>
+
+  <!-- ══ DRINKS ISSUES ══════════════════════════════════ -->
+  <div class="section-header issues">Drinks Issues</div>
+
+  <div class="freq-heading">Low / Rare Frequency Complaints</div>
+  <ul class="item-list">
+    <li><div class="item-content">
+      <span class="item-name">Daydreaming</span>
+      <span class="item-desc">Guest did not enjoy the cocktail initially. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Termination Letter</span>
+      <span class="item-desc">Described as a bit too strong for the guest's taste. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Elderflower Spritz</span>
+      <span class="item-desc">Guest did not enjoy it. (1)</span>
+    </div></li>
+  </ul>
+
+  <!-- ══ FOOD & DRINKS COMPLIMENTS ═════════════════════ -->
+  <div class="section-header compliments">Food &amp; Drinks Compliments</div>
+
+  <div class="freq-heading">High Frequency Highlights</div>
+  <ul class="item-list">
+    <li><div class="item-content">
+      <span class="item-name">XXL Monstruo Churros</span>
+      <span class="item-desc">Described as exceptionally good and amazing. Frequently named as a favorite dessert. (7)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Loaded Nachos / Nachos &amp; Home-Made Jalapeño Dip</span>
+      <span class="item-desc">Consistently described as delicious. One guest noted they exceeded expectations. (5)</span>
+    </div></li>
+  </ul>
+
+  <div class="freq-heading">Moderate Frequency Highlights</div>
+  <ul class="item-list">
+    <li><div class="item-content">
+      <span class="item-name">Singaporean Laksa Bowl</span>
+      <span class="item-desc">Praised for great flavors. Named as a favorite and cited as a reason for return visits, including one guest's fourth visit. (4)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Lyla Fried Chicken</span>
+      <span class="item-desc">Guests enjoyed it. One specifically preferred it over the nachos. (3)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Wontons with Chilli Oil</span>
+      <span class="item-desc">Described as really good. Guests asked for no changes to the preparation. (3)</span>
+    </div></li>
+  </ul>
+
+  <div class="freq-heading">Low / Rare Frequency Highlights</div>
+  <ul class="item-list">
+    <li><div class="item-content">
+      <span class="item-name">Freshly Baked Garlic Bread</span>
+      <span class="item-desc">Described as mind-blowing. Guests specifically noted the lightness and homemade quality of the butter and bread. (2)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Spinach and Ricotta Gnocchi</span>
+      <span class="item-desc">Enjoyed by guests. (2)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Brooklyn Blackout Cake</span>
+      <span class="item-desc">Highlighted as a favorite dessert. (2)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Filo Wrapped Cheesecake</span>
+      <span class="item-desc">Described as good. One guest said it was the best they've ever had. (2)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Bangkok Street Fried Rice</span>
+      <span class="item-desc">Enjoyed by guests. (2)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Baked Cheese and Spinach Rolls</span>
+      <span class="item-desc">Described as remarkable. Specifically enjoyed by children. Cream cheese component was noted. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Prawns Moilee</span>
+      <span class="item-desc">Highlighted as a standout dish. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Gelato</span>
+      <span class="item-desc">Described as very tasty. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Spaghetti Tetrazzini</span>
+      <span class="item-desc">Highly appreciated by the guest. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Raspberry Wine</span>
+      <span class="item-desc">Specifically noted as an enjoyed drink. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Stuffed Turkish Dumplings</span>
+      <span class="item-desc">Described as a guest's favorite item. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Dan Dan Noodles</span>
+      <span class="item-desc">Mentioned as an enjoyable dish. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Rabri</span>
+      <span class="item-desc">Specifically appreciated by the guest. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Avocado &amp; Quinoa Salad</span>
+      <span class="item-desc">Loved by the guest. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Chocolate Coma</span>
+      <span class="item-desc">Highlighted as a standout dessert. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Chicken Enchiladas</span>
+      <span class="item-desc">Mentioned as an enjoyable dish. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Pudding Platter</span>
+      <span class="item-desc">Described as an excellent dessert. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Crispy Fried Chicken Burger</span>
+      <span class="item-desc">Guest was happy with this dish. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Kimchi Chicken Burger</span>
+      <span class="item-desc">Guest was happy with this dish. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Daydreaming</span>
+      <span class="item-desc">Specifically praised alongside bartender recommendations. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">P**k Sauce Spaghetti</span>
+      <span class="item-desc">Guest expressed enjoyment of the dish. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Pav Da Board</span>
+      <span class="item-desc">Guest expressed enjoyment of the dish. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Cornfish</span>
+      <span class="item-desc">Guest was happy with this dish. (1)</span>
+    </div></li>
+  </ul>
+
+  <!-- ══ AMBIENCE ISSUES ════════════════════════════════ -->
+  <div class="section-header issues">Ambience Issues</div>
+
+  <div class="freq-heading">Moderate Frequency Complaints</div>
+  <ul class="item-list">
+    <li><div class="item-content">
+      <span class="item-name">Music</span>
+      <span class="item-desc">Music reported as too loud and high-tempo by some guests. Others found it too dull and less lively after live performances ended. (4)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Lighting</span>
+      <span class="item-desc">Some guests found the lighting too dark — specifically noted as affecting photography. One guest found it too bright. (3)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Seating and Tables</span>
+      <span class="item-desc">Seating reported as uncomfortable — chairs described as small, low, or awkward. Specific requested tables were unavailable. (3)</span>
+    </div></li>
+  </ul>
+
+  <div class="freq-heading">Low / Rare Frequency Complaints</div>
+  <ul class="item-list">
+    <li><div class="item-content">
+      <span class="item-name">Outdoor Seating</span>
+      <span class="item-desc">Rain and crowd overflow created disruption in the outdoor seating area. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Fabrics</span>
+      <span class="item-desc">Guest reported an issue with the fabrics. (1)</span>
+    </div></li>
+  </ul>
+
+  <!-- ══ AMBIENCE COMPLIMENTS ═══════════════════════════ -->
+  <div class="section-header compliments">Ambience Compliments</div>
+
+  <div class="freq-heading">High Frequency Highlights</div>
+  <ul class="item-list">
+    <li><div class="item-content">
+      <span class="item-name">Music</span>
+      <span class="item-desc">Guests praised the music selection, rhythm, and songs. Live band, DJ, and Wednesday's music specifically described as perfect, superb, and satisfying. (8)</span>
+    </div></li>
+  </ul>
+
+  <div class="freq-heading">Low / Rare Frequency Highlights</div>
+  <ul class="item-list">
+    <li><div class="item-content">
+      <span class="item-name">Candlelight</span>
+      <span class="item-desc">Guests enjoyed the candlelight dinners. Described the candlelight ambience as amazing. (2)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Seating</span>
+      <span class="item-desc">Guests enjoyed the seating area. Specific appreciation noted for the wall at their table. (2)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Water Temperature</span>
+      <span class="item-desc">Guest complimented the water temperature, describing it as the best part of their visit. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Décor, Layout, and Design</span>
+      <span class="item-desc">Positive feedback for the overall décor, layout, and design of the restaurant. (1)</span>
+    </div></li>
+  </ul>
+
+  <!-- ══ SERVICE ISSUES ═════════════════════════════════ -->
+  <div class="section-header issues">Service Issues</div>
+
+  <div class="freq-heading">Moderate Frequency Complaints</div>
+  <ul class="item-list">
+    <li><div class="item-content">
+      <span class="item-name">Order Processing Errors</span>
+      <span class="item-desc">Orders either did not go through or were completely forgotten. Resulted in significant delays. (2)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Table Availability and Requests</span>
+      <span class="item-desc">Guests waited for a table and had to ask multiple times before being seated. (2)</span>
+    </div></li>
+  </ul>
+
+  <div class="freq-heading">Low / Rare Frequency Complaints</div>
+  <ul class="item-list">
+    <li><div class="item-content">
+      <span class="item-name">Baby Chair</span>
+      <span class="item-desc">Baby chair not provided despite being requested. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Meal Pacing</span>
+      <span class="item-desc">Guests felt rushed through their meal. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Order Status Communication</span>
+      <span class="item-desc">Guests were unsure if their food order had been placed. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Cocktail Service Speed</span>
+      <span class="item-desc">Guests asked for cocktails to be served faster. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Food Arrival Communication</span>
+      <span class="item-desc">Guests had to ask about food arrival times due to delays. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Large Table Dish Coordination</span>
+      <span class="item-desc">Dishes for a large party did not arrive together. Some guests ate while others waited. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Dietary Serving Errors</span>
+      <span class="item-desc">Staff served and labeled dishes incorrectly, causing confusion between vegetarian and non-vegetarian items. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Customer Recognition</span>
+      <span class="item-desc">A long-term regular from the same building noted they had never received a loyalty discount. (1)</span>
+    </div></li>
+  </ul>
+
+  <!-- ══ SERVICE COMPLIMENTS ════════════════════════════ -->
+  <div class="section-header compliments">Service Compliments</div>
+
+  <div class="freq-heading">High Frequency Highlights</div>
+  <ul class="item-list">
+    <li><div class="item-content">
+      <span class="item-name">Manager Suggestions and Recommendations</span>
+      <span class="item-desc">Guests appreciated the manager's recommendations and suggestions across multiple visits. (5)</span>
+    </div></li>
+  </ul>
+
+  <div class="freq-heading">Moderate Frequency Highlights</div>
+  <ul class="item-list">
+    <li><div class="item-content">
+      <span class="item-name">Server and Bartender Recommendations</span>
+      <span class="item-desc">Guests appreciated menu and drink suggestions from servers and the bartender. (4)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Manager Vignesh</span>
+      <span class="item-desc">Praised for being a great host and providing excellent service. (3)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Quick and Efficient Service</span>
+      <span class="item-desc">Short wait times and fast food delivery noted. Guests did not have to ask staff repeatedly. (3)</span>
+    </div></li>
+  </ul>
+
+  <div class="freq-heading">Low / Rare Frequency Highlights</div>
+  <ul class="item-list">
+    <li><div class="item-content">
+      <span class="item-name">Tanzila / Tanjila</span>
+      <span class="item-desc">Commended for hosting and assistance in setting up and managing the outdoor seating area. (2)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Birthday Celebrations</span>
+      <span class="item-desc">Guests appreciated birthday wishes and a personalized message written on a Brooklyn Blackout Cake. (2)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Chef Omar</span>
+      <span class="item-desc">Received direct compliments for cooking. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Akash</span>
+      <span class="item-desc">Praised for attentive service. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Shahrul</span>
+      <span class="item-desc">Noted for attentiveness and creating a comfortable environment for guests. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Special Request Fulfillment</span>
+      <span class="item-desc">Guest's request for extra chocolate was fulfilled promptly. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Mr. Akbar</span>
+      <span class="item-desc">Praised for providing good service alongside the manager. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Kamlesh</span>
+      <span class="item-desc">Praised for guiding guests through the menu. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Daydreaming Cocktail</span>
+      <span class="item-desc">Guests praised the drinks and specifically named this cocktail. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Siddhesh</span>
+      <span class="item-desc">Praised for helping a guest select a cocktail and providing a good experience. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Staff Patience</span>
+      <span class="item-desc">Guests thanked staff for their patience. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Drink Service</span>
+      <span class="item-desc">Beverage service specifically noted as satisfying. (1)</span>
+    </div></li>
+    <li><div class="item-content">
+      <span class="item-name">Sameer</span>
+      <span class="item-desc">Praised by name for good service. (1)</span>
+    </div></li>
+  </ul>
+
+</div>
+</body>
+</html>
